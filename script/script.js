@@ -117,7 +117,7 @@ mainContainer.addEventListener('click', function (event) {
         const remote = parenNode.querySelector('.remote').innerText
         const appliedBtn = parenNode.querySelector('.appliedBtn').innerText
         const build = parenNode.querySelector('.build').innerText
-        const img = parenNode.querySelector('.img').innerText
+        // const img = parenNode.querySelector('.img').innerText
         // console.log( mobile ,react, remote, appliedBtn, build , img)
 
         parenNode.querySelector('.appliedBtn').innerHTML = 'Reject'
@@ -128,7 +128,7 @@ mainContainer.addEventListener('click', function (event) {
             remote,
             appliedBtn: 'Reject',
             build,
-            img
+            
         }
         const mobileExist = rejectedList.find(item => item.mobile == cardInfo.mobile);
 
